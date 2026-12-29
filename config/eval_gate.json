@@ -1,0 +1,10 @@
+{
+  "thresholds": {
+    "recall_at_k": 0.90,
+    "mrr": 0.85,
+    "keyword_coverage": 0.85,
+    "citation_precision": 0.85,
+    "grounding_score": 0.95,
+    "refusal_accuracy": 0.90
+  }
+}

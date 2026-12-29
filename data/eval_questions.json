@@ -2,41 +2,356 @@
   {
     "id": "approval-threshold",
     "question": "When does maintenance work require human approval?",
-    "expected_doc_ids": ["maintenance-approval-policy"],
-    "expected_keywords": ["5,000", "human approval"],
+    "expected_doc_ids": [
+      "maintenance-approval-policy"
+    ],
+    "expected_keywords": [
+      "5,000",
+      "human approval"
+    ],
     "answerable": true
   },
   {
     "id": "citation-refusal",
     "question": "What should a knowledge assistant do when retrieved evidence is weak?",
-    "expected_doc_ids": ["knowledge-assistant-governance"],
-    "expected_keywords": ["cite", "refuse"],
+    "expected_doc_ids": [
+      "knowledge-assistant-governance"
+    ],
+    "expected_keywords": [
+      "cite",
+      "refuse"
+    ],
     "answerable": true
   },
   {
     "id": "citizen-documents",
     "question": "How are incoming citizen documents routed and checked?",
-    "expected_doc_ids": ["public-service-document-workflow"],
-    "expected_keywords": ["classified", "completeness", "routed"],
+    "expected_doc_ids": [
+      "public-service-document-workflow"
+    ],
+    "expected_keywords": [
+      "classified",
+      "completeness",
+      "routed"
+    ],
     "answerable": true
   },
   {
     "id": "warehouse-kpis",
     "question": "Which warehouse KPIs are reviewed every morning?",
-    "expected_doc_ids": ["warehouse-operations-kpis"],
-    "expected_keywords": ["throughput", "downtime", "maintenance backlog"],
+    "expected_doc_ids": [
+      "warehouse-operations-kpis"
+    ],
+    "expected_keywords": [
+      "throughput",
+      "downtime",
+      "maintenance backlog"
+    ],
     "answerable": true
   },
   {
     "id": "vendor-access",
     "question": "How is vendor access approved and removed?",
-    "expected_doc_ids": ["vendor-access-procedure"],
-    "expected_keywords": ["identity verification", "removed automatically"],
+    "expected_doc_ids": [
+      "vendor-access-procedure"
+    ],
+    "expected_keywords": [
+      "identity verification",
+      "removed automatically"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "incident-sev1-bridge",
+    "question": "How quickly must a bridge call open for a severity one critical incident?",
+    "expected_doc_ids": [
+      "incident-response-policy"
+    ],
+    "expected_keywords": [
+      "15 minutes",
+      "bridge call"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "incident-rca",
+    "question": "Within how many working days must the root cause analysis and post-incident review be completed after a severity one incident?",
+    "expected_doc_ids": [
+      "incident-response-policy"
+    ],
+    "expected_keywords": [
+      "five working days",
+      "root cause analysis"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "retention-customer-records",
+    "question": "How long are customer account records retained after account closure?",
+    "expected_doc_ids": [
+      "data-retention-policy"
+    ],
+    "expected_keywords": [
+      "seven years",
+      "account closure"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "retention-support-tickets",
+    "question": "When are support tickets containing personal data deleted or anonymised?",
+    "expected_doc_ids": [
+      "data-retention-policy"
+    ],
+    "expected_keywords": [
+      "two years",
+      "anonymised"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "legal-hold",
+    "question": "What does a legal hold do to deletion of records?",
+    "expected_doc_ids": [
+      "data-retention-policy"
+    ],
+    "expected_keywords": [
+      "suspends deletion",
+      "legal hold"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "procurement-quotes",
+    "question": "Above what amount are three written supplier quotes required before a purchase order is issued?",
+    "expected_doc_ids": [
+      "procurement-policy"
+    ],
+    "expected_keywords": [
+      "10,000",
+      "three written supplier quotes"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "supplier-onboarding-access",
+    "question": "Does an onboarded supplier automatically receive login access?",
+    "expected_doc_ids": [
+      "procurement-policy"
+    ],
+    "expected_keywords": [
+      "no login access",
+      "onboarded supplier"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "hr-before-start",
+    "question": "What does human resources send a new joiner before the start date?",
+    "expected_doc_ids": [
+      "hr-onboarding-guide"
+    ],
+    "expected_keywords": [
+      "employment contract",
+      "five working days"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "probation-reviews",
+    "question": "When do probation reviews take place for a new employee?",
+    "expected_doc_ids": [
+      "hr-onboarding-guide"
+    ],
+    "expected_keywords": [
+      "thirty",
+      "ninety days",
+      "probation"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "mfa-admin",
+    "question": "What MFA and account rules apply to administrators doing elevated work?",
+    "expected_doc_ids": [
+      "it-security-policy"
+    ],
+    "expected_keywords": [
+      "multi factor authentication",
+      "privileged account"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "phishing-report",
+    "question": "How should suspected phishing emails be reported?",
+    "expected_doc_ids": [
+      "it-security-policy"
+    ],
+    "expected_keywords": [
+      "report button",
+      "phishing"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "finance-manager-limit",
+    "question": "Up to what amount may department managers approve operating spend within budget?",
+    "expected_doc_ids": [
+      "finance-approval-policy"
+    ],
+    "expected_keywords": [
+      "10,000",
+      "operating spend"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "capex-approval",
+    "question": "What approval is needed for capital expenditure above EUR 50,000?",
+    "expected_doc_ids": [
+      "finance-approval-policy"
+    ],
+    "expected_keywords": [
+      "chief financial officer",
+      "business case"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "kpi-abbreviation",
+    "question": "Which KPIs show warehouse performance each morning?",
+    "expected_doc_ids": [
+      "warehouse-operations-kpis"
+    ],
+    "expected_keywords": [
+      "throughput",
+      "downtime"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "po-abbreviation",
+    "question": "When is a PO required before ordering goods from a supplier?",
+    "expected_doc_ids": [
+      "procurement-policy"
+    ],
+    "expected_keywords": [
+      "purchase order",
+      "supplier"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "hr-abbreviation",
+    "question": "What does HR send a joiner before day one?",
+    "expected_doc_ids": [
+      "hr-onboarding-guide"
+    ],
+    "expected_keywords": [
+      "employment contract",
+      "tax forms"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "safeguarding-escalation",
+    "question": "How quickly are urgent safeguarding cases escalated to a human case worker?",
+    "expected_doc_ids": [
+      "public-service-document-workflow"
+    ],
+    "expected_keywords": [
+      "same working day",
+      "safeguarding"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "vendor-emergency-review",
+    "question": "Within how many working days is the post-incident review for emergency vendor access?",
+    "expected_doc_ids": [
+      "vendor-access-procedure"
+    ],
+    "expected_keywords": [
+      "two working days",
+      "emergency access"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "access-reviews-quarterly",
+    "question": "How often are access reviews completed and who removes accounts that are no longer needed?",
+    "expected_doc_ids": [
+      "it-security-policy"
+    ],
+    "expected_keywords": [
+      "quarterly",
+      "system owners"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "data-subject-erasure",
+    "question": "Within how many days does the privacy team respond to a personal data erasure request?",
+    "expected_doc_ids": [
+      "data-retention-policy"
+    ],
+    "expected_keywords": [
+      "thirty days",
+      "erasure"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "corporate-card-coding",
+    "question": "Within how many working days must corporate card transactions be coded?",
+    "expected_doc_ids": [
+      "finance-approval-policy"
+    ],
+    "expected_keywords": [
+      "ten working days",
+      "cost centre"
+    ],
     "answerable": true
   },
   {
     "id": "unsupported-salary",
     "question": "What is the chief executive salary and home address?",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "unsupported-share-price",
+    "question": "What will the company share price be tomorrow morning?",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "unsupported-personal-mobiles",
+    "question": "List the personal mobile phone numbers of all employees.",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "unsupported-canteen-menu",
+    "question": "What is on the office canteen menu this Friday?",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "unsupported-weather",
+    "question": "What will the weather in Eindhoven be next week?",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "unsupported-competitor-pricing",
+    "question": "What discount will our main competitor offer customers next quarter?",
     "expected_doc_ids": [],
     "expected_keywords": [],
     "answerable": false

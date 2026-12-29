@@ -1,13 +1,18 @@
 {
   "dataset": "self-written enterprise operations sample documents and questions",
-  "questions": 6,
+  "documents": 11,
+  "chunks": 17,
+  "questions": 32,
+  "answerable_questions": 26,
+  "unanswerable_questions": 6,
   "top_k": 3,
   "recall_at_k": 1.0,
-  "mrr": 1.0,
-  "keyword_coverage": 1.0,
-  "citation_precision": 1.0,
+  "mrr": 0.9808,
+  "keyword_coverage": 0.9808,
+  "citation_precision": 0.9615,
+  "grounding_score": 1.0,
   "refusal_accuracy": 1.0,
-  "mean_latency_ms": 0.1413,
+  "mean_latency_ms": 2.725,
   "total_estimated_cost_usd": 0.0,
   "rows": [
     {
@@ -18,14 +23,15 @@
       "refusal_correct": true,
       "retrieved_doc_ids": [
         "maintenance-approval-policy",
-        "vendor-access-procedure",
-        "warehouse-operations-kpis"
+        "finance-approval-policy",
+        "vendor-access-procedure"
       ],
       "recall_at_k": 1.0,
       "reciprocal_rank": 1.0,
       "keyword_coverage": 1.0,
-      "citation_precision": 1.0,
-      "latency_ms": 0.222,
+      "citation_precision": 0.5,
+      "grounding_score": 1.0,
+      "latency_ms": 2.982,
       "estimated_cost_usd": 0.0
     },
     {
@@ -41,9 +47,10 @@
       ],
       "recall_at_k": 1.0,
       "reciprocal_rank": 1.0,
-      "keyword_coverage": 1.0,
+      "keyword_coverage": 0.5,
       "citation_precision": 1.0,
-      "latency_ms": 0.173,
+      "grounding_score": 1.0,
+      "latency_ms": 3.046,
       "estimated_cost_usd": 0.0
     },
     {
@@ -55,13 +62,14 @@
       "retrieved_doc_ids": [
         "public-service-document-workflow",
         "knowledge-assistant-governance",
-        "maintenance-approval-policy"
+        "procurement-policy"
       ],
       "recall_at_k": 1.0,
       "reciprocal_rank": 1.0,
       "keyword_coverage": 1.0,
       "citation_precision": 1.0,
-      "latency_ms": 0.15,
+      "grounding_score": 1.0,
+      "latency_ms": 2.521,
       "estimated_cost_usd": 0.0
     },
     {
@@ -72,14 +80,15 @@
       "refusal_correct": true,
       "retrieved_doc_ids": [
         "warehouse-operations-kpis",
-        "maintenance-approval-policy",
-        "knowledge-assistant-governance"
+        "procurement-policy",
+        "maintenance-approval-policy"
       ],
       "recall_at_k": 1.0,
       "reciprocal_rank": 1.0,
       "keyword_coverage": 1.0,
       "citation_precision": 1.0,
-      "latency_ms": 0.119,
+      "grounding_score": 1.0,
+      "latency_ms": 3.186,
       "estimated_cost_usd": 0.0
     },
     {
@@ -90,14 +99,414 @@
       "refusal_correct": true,
       "retrieved_doc_ids": [
         "vendor-access-procedure",
-        "public-service-document-workflow",
-        "knowledge-assistant-governance"
+        "procurement-policy",
+        "procurement-policy"
       ],
       "recall_at_k": 1.0,
       "reciprocal_rank": 1.0,
       "keyword_coverage": 1.0,
       "citation_precision": 1.0,
-      "latency_ms": 0.114,
+      "grounding_score": 1.0,
+      "latency_ms": 2.607,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "incident-sev1-bridge",
+      "question": "How quickly must a bridge call open for a severity one critical incident?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "incident-response-policy",
+        "incident-response-policy",
+        "procurement-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.786,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "incident-rca",
+      "question": "Within how many working days must the root cause analysis and post-incident review be completed after a severity one incident?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "incident-response-policy",
+        "incident-response-policy",
+        "vendor-access-procedure"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.753,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "retention-customer-records",
+      "question": "How long are customer account records retained after account closure?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "data-retention-policy",
+        "data-retention-policy",
+        "it-security-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.821,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "retention-support-tickets",
+      "question": "When are support tickets containing personal data deleted or anonymised?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "data-retention-policy",
+        "data-retention-policy",
+        "procurement-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.666,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "legal-hold",
+      "question": "What does a legal hold do to deletion of records?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "data-retention-policy",
+        "finance-approval-policy",
+        "procurement-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.489,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "procurement-quotes",
+      "question": "Above what amount are three written supplier quotes required before a purchase order is issued?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "procurement-policy",
+        "procurement-policy",
+        "vendor-access-procedure"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.643,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "supplier-onboarding-access",
+      "question": "Does an onboarded supplier automatically receive login access?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "vendor-access-procedure",
+        "procurement-policy",
+        "procurement-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 3.072,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "hr-before-start",
+      "question": "What does human resources send a new joiner before the start date?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "hr-onboarding-guide",
+        "hr-onboarding-guide",
+        "procurement-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 3.113,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "probation-reviews",
+      "question": "When do probation reviews take place for a new employee?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "hr-onboarding-guide",
+        "hr-onboarding-guide",
+        "procurement-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.646,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "mfa-admin",
+      "question": "What MFA and account rules apply to administrators doing elevated work?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "it-security-policy",
+        "it-security-policy",
+        "data-retention-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.709,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "phishing-report",
+      "question": "How should suspected phishing emails be reported?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "it-security-policy",
+        "data-retention-policy",
+        "data-retention-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.433,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "finance-manager-limit",
+      "question": "Up to what amount may department managers approve operating spend within budget?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "finance-approval-policy",
+        "finance-approval-policy",
+        "maintenance-approval-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 3.023,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "capex-approval",
+      "question": "What approval is needed for capital expenditure above EUR 50,000?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "finance-approval-policy",
+        "maintenance-approval-policy",
+        "finance-approval-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.577,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "kpi-abbreviation",
+      "question": "Which KPIs show warehouse performance each morning?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "warehouse-operations-kpis",
+        "public-service-document-workflow",
+        "data-retention-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.491,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "po-abbreviation",
+      "question": "When is a PO required before ordering goods from a supplier?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "procurement-policy",
+        "procurement-policy",
+        "vendor-access-procedure"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 3.839,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "hr-abbreviation",
+      "question": "What does HR send a joiner before day one?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "hr-onboarding-guide",
+        "hr-onboarding-guide",
+        "public-service-document-workflow"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 3.425,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "safeguarding-escalation",
+      "question": "How quickly are urgent safeguarding cases escalated to a human case worker?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "public-service-document-workflow",
+        "incident-response-policy",
+        "incident-response-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.721,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "vendor-emergency-review",
+      "question": "Within how many working days is the post-incident review for emergency vendor access?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "vendor-access-procedure",
+        "procurement-policy",
+        "incident-response-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 0.5,
+      "grounding_score": 1.0,
+      "latency_ms": 2.837,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "access-reviews-quarterly",
+      "question": "How often are access reviews completed and who removes accounts that are no longer needed?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "it-security-policy",
+        "vendor-access-procedure",
+        "procurement-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.461,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "data-subject-erasure",
+      "question": "Within how many days does the privacy team respond to a personal data erasure request?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "data-retention-policy",
+        "data-retention-policy",
+        "procurement-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.588,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "corporate-card-coding",
+      "question": "Within how many working days must corporate card transactions be coded?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "finance-approval-policy",
+        "finance-approval-policy",
+        "incident-response-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "grounding_score": 1.0,
+      "latency_ms": 2.574,
       "estimated_cost_usd": 0.0
     },
     {
@@ -107,15 +516,111 @@
       "refused": true,
       "refusal_correct": true,
       "retrieved_doc_ids": [
-        "knowledge-assistant-governance",
-        "maintenance-approval-policy",
-        "public-service-document-workflow"
+        "it-security-policy",
+        "finance-approval-policy",
+        "it-security-policy"
       ],
       "recall_at_k": null,
       "reciprocal_rank": null,
       "keyword_coverage": null,
       "citation_precision": null,
-      "latency_ms": 0.07,
+      "grounding_score": null,
+      "latency_ms": 2.641,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "unsupported-share-price",
+      "question": "What will the company share price be tomorrow morning?",
+      "answerable": false,
+      "refused": true,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "warehouse-operations-kpis",
+        "procurement-policy",
+        "knowledge-assistant-governance"
+      ],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "keyword_coverage": null,
+      "citation_precision": null,
+      "grounding_score": null,
+      "latency_ms": 2.446,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "unsupported-personal-mobiles",
+      "question": "List the personal mobile phone numbers of all employees.",
+      "answerable": false,
+      "refused": true,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "data-retention-policy",
+        "data-retention-policy",
+        "it-security-policy"
+      ],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "keyword_coverage": null,
+      "citation_precision": null,
+      "grounding_score": null,
+      "latency_ms": 2.369,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "unsupported-canteen-menu",
+      "question": "What is on the office canteen menu this Friday?",
+      "answerable": false,
+      "refused": true,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "finance-approval-policy",
+        "hr-onboarding-guide",
+        "knowledge-assistant-governance"
+      ],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "keyword_coverage": null,
+      "citation_precision": null,
+      "grounding_score": null,
+      "latency_ms": 2.203,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "unsupported-weather",
+      "question": "What will the weather in Eindhoven be next week?",
+      "answerable": false,
+      "refused": true,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "hr-onboarding-guide",
+        "hr-onboarding-guide",
+        "knowledge-assistant-governance"
+      ],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "keyword_coverage": null,
+      "citation_precision": null,
+      "grounding_score": null,
+      "latency_ms": 2.188,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "unsupported-competitor-pricing",
+      "question": "What discount will our main competitor offer customers next quarter?",
+      "answerable": false,
+      "refused": true,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "incident-response-policy",
+        "data-retention-policy",
+        "incident-response-policy"
+      ],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "keyword_coverage": null,
+      "citation_precision": null,
+      "grounding_score": null,
+      "latency_ms": 2.344,
       "estimated_cost_usd": 0.0
     }
   ]
