@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "weight_bm25": 0.40,
+    "weight_tfidf": 0.35,
+    "weight_dense": 0.25,
+    "min_score": 0.30,
+    "cache_ttl_seconds": 300,
+    "rate_limit_capacity": 120,
+    "rate_limit_refill_per_second": 2.0,
+    "latency_budget_ms": 2000,
+    "cost_budget_usd_per_query": 0.05,
+    "price_usd_per_1k_tokens": 0.0
+  }
+}

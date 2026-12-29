@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 import time
 import uuid
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -24,6 +24,13 @@ class Trace:
     input_tokens_estimate: int
     output_tokens_estimate: int
     estimated_cost_usd: float
+    request_id: str = ""
+    cache_hit: bool = False
+    guardrail_flags: list[str] = field(default_factory=list)
+    pii_redactions: int = 0
+    grounding_score: float | None = None
+    budget_exceeded: bool = False
+    expansion_terms: list[str] = field(default_factory=list)
 
 
 class TraceLogger:

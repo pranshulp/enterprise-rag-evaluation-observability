@@ -48,7 +48,7 @@ class LocalExtractiveProvider:
 
         query_terms = set(tokenize(question))
         candidates = []
-        score_floor = max(min_score, retrieved[0]["score"] * 0.5)
+        score_floor = max(min_score, retrieved[0]["score"] * 0.65)
         for rank, item in enumerate(retrieved):
             if item["score"] < score_floor:
                 continue
@@ -64,6 +64,9 @@ class LocalExtractiveProvider:
                 0.0, self.name, self.mode,
             )
 
+        best_overlap = max(c[0] for c in candidates)
+        overlap_floor = max(2, -(-best_overlap * 3 // 5))  # ceil(0.6 * best)
+        candidates = [c for c in candidates if c[0] >= overlap_floor] or candidates
         selected = []
         citations = []
         for _, _, sentence, chunk_id in sorted(candidates, reverse=True):

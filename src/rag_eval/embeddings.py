@@ -19,9 +19,29 @@ STOPWORDS = {
 }
 
 
+def stem(token: str) -> str:
+    """Very light suffix stemming so approve/approved/approval and
+    require/requires match. Consistent on query and document sides."""
+    if len(token) > 5 and token.endswith("ies"):
+        token = token[:-3] + "y"
+    elif len(token) > 6 and token.endswith("ing"):
+        token = token[:-3]
+    elif len(token) > 5 and token.endswith("ed"):
+        token = token[:-2]
+    if len(token) > 7 and token.endswith("al"):
+        token = token[:-2]
+    if len(token) > 4 and token.endswith("es"):
+        token = token[:-2]
+    elif len(token) > 3 and token.endswith("s"):
+        token = token[:-1]
+    if len(token) > 4 and token.endswith("e"):
+        token = token[:-1]
+    return token
+
+
 def tokenize(text: str) -> list[str]:
     return [
-        token
+        stem(token)
         for token in re.findall(r"[a-z0-9][a-z0-9_-]*", text.lower())
         if token not in STOPWORDS and len(token) > 1
     ]
