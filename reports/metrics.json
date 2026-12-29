@@ -1,0 +1,122 @@
+{
+  "dataset": "self-written enterprise operations sample documents and questions",
+  "questions": 6,
+  "top_k": 3,
+  "recall_at_k": 1.0,
+  "mrr": 1.0,
+  "keyword_coverage": 1.0,
+  "citation_precision": 1.0,
+  "refusal_accuracy": 1.0,
+  "mean_latency_ms": 0.1413,
+  "total_estimated_cost_usd": 0.0,
+  "rows": [
+    {
+      "id": "approval-threshold",
+      "question": "When does maintenance work require human approval?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "maintenance-approval-policy",
+        "vendor-access-procedure",
+        "warehouse-operations-kpis"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "latency_ms": 0.222,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "citation-refusal",
+      "question": "What should a knowledge assistant do when retrieved evidence is weak?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "knowledge-assistant-governance",
+        "maintenance-approval-policy",
+        "warehouse-operations-kpis"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "latency_ms": 0.173,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "citizen-documents",
+      "question": "How are incoming citizen documents routed and checked?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "public-service-document-workflow",
+        "knowledge-assistant-governance",
+        "maintenance-approval-policy"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "latency_ms": 0.15,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "warehouse-kpis",
+      "question": "Which warehouse KPIs are reviewed every morning?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "warehouse-operations-kpis",
+        "maintenance-approval-policy",
+        "knowledge-assistant-governance"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "latency_ms": 0.119,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "vendor-access",
+      "question": "How is vendor access approved and removed?",
+      "answerable": true,
+      "refused": false,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "vendor-access-procedure",
+        "public-service-document-workflow",
+        "knowledge-assistant-governance"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "keyword_coverage": 1.0,
+      "citation_precision": 1.0,
+      "latency_ms": 0.114,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "id": "unsupported-salary",
+      "question": "What is the chief executive salary and home address?",
+      "answerable": false,
+      "refused": true,
+      "refusal_correct": true,
+      "retrieved_doc_ids": [
+        "knowledge-assistant-governance",
+        "maintenance-approval-policy",
+        "public-service-document-workflow"
+      ],
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "keyword_coverage": null,
+      "citation_precision": null,
+      "latency_ms": 0.07,
+      "estimated_cost_usd": 0.0
+    }
+  ]
+}

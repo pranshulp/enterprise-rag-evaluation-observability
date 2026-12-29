@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>RAG Evaluation and Observability Report</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:1100px;margin:40px auto;padding:0 20px;color:#17202a}
+table{border-collapse:collapse;width:100%;margin:16px 0}td,th{border:1px solid #d5dbe1;padding:8px;text-align:left}
+.note{background:#fff4d6;padding:12px;border-radius:8px}
+</style></head><body>
+<h1>RAG Evaluation and Observability Report</h1>
+<p class="note">Local extractive demo over self-written sample documents.
+No hosted LLM was called; estimated cost is therefore USD 0 for this run.</p>
+<h2>Summary</h2><table><tr><td>questions</td><td>6</td></tr><tr><td>top_k</td><td>3</td></tr><tr><td>recall_at_k</td><td>1.0</td></tr><tr><td>mrr</td><td>1.0</td></tr><tr><td>keyword_coverage</td><td>1.0</td></tr><tr><td>citation_precision</td><td>1.0</td></tr><tr><td>refusal_accuracy</td><td>1.0</td></tr><tr><td>mean_latency_ms</td><td>0.1413</td></tr><tr><td>total_estimated_cost_usd</td><td>0.0</td></tr></table>
+<h2>Per-question results</h2>
+<table><tr><th>ID</th><th>Question</th><th>Retrieved docs</th><th>Recall@k</th>
+<th>Keyword coverage</th><th>Refused</th><th>Latency ms</th></tr><tr><td>approval-threshold</td><td>When does maintenance work require human approval?</td><td>maintenance-approval-policy, vendor-access-procedure, warehouse-operations-kpis</td><td>1.0</td><td>1.0</td><td>False</td><td>0.222</td></tr><tr><td>citation-refusal</td><td>What should a knowledge assistant do when retrieved evidence is weak?</td><td>knowledge-assistant-governance, maintenance-approval-policy, warehouse-operations-kpis</td><td>1.0</td><td>1.0</td><td>False</td><td>0.173</td></tr><tr><td>citizen-documents</td><td>How are incoming citizen documents routed and checked?</td><td>public-service-document-workflow, knowledge-assistant-governance, maintenance-approval-policy</td><td>1.0</td><td>1.0</td><td>False</td><td>0.15</td></tr><tr><td>warehouse-kpis</td><td>Which warehouse KPIs are reviewed every morning?</td><td>warehouse-operations-kpis, maintenance-approval-policy, knowledge-assistant-governance</td><td>1.0</td><td>1.0</td><td>False</td><td>0.119</td></tr><tr><td>vendor-access</td><td>How is vendor access approved and removed?</td><td>vendor-access-procedure, public-service-document-workflow, knowledge-assistant-governance</td><td>1.0</td><td>1.0</td><td>False</td><td>0.114</td></tr><tr><td>unsupported-salary</td><td>What is the chief executive salary and home address?</td><td>knowledge-assistant-governance, maintenance-approval-policy, public-service-document-workflow</td><td>None</td><td>None</td><td>True</td><td>0.07</td></tr></table>
+</body></html>
