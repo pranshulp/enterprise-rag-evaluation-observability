@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rag-evaluation-observability"
-version = "0.1.0"
+version = "0.2.0"
 description = "Local enterprise RAG evaluation and observability demo with citations and guardrails"
 requires-python = ">=3.11"
 dependencies = []

@@ -1,0 +1,6 @@
+resources:
+  - configmap.yaml
+  - deployment.yaml
+  - service.yaml
+  - hpa.yaml
+# secret.example.yaml is intentionally excluded; create the secret out of band.

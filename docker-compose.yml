@@ -1,0 +1,24 @@
+services:
+  rag-api:
+    build: .
+    image: rag-evaluation-observability:local
+    ports:
+      - "8001:8001"
+    environment:
+      RAG_LOG_LEVEL: "INFO"
+      # Optional API-key auth: uncomment to require X-API-Key / Bearer.
+      # RAG_API_KEY: "change-me-in-a-real-deployment"
+      RAG_CACHE_TTL_SECONDS: "300"
+      RAG_RATE_LIMIT_CAPACITY: "120"
+      RAG_RATE_LIMIT_REFILL_PER_SECOND: "2"
+      RAG_LATENCY_BUDGET_MS: "2000"
+      RAG_COST_BUDGET_USD_PER_QUERY: "0.05"
+    read_only: true
+    tmpfs:
+      - /tmp
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health', timeout=2)"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
