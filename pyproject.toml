@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-evaluation-observability"
+version = "0.1.0"
+description = "Local enterprise RAG evaluation and observability demo with citations and guardrails"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+rag-eval = "rag_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

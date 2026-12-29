@@ -1,0 +1,44 @@
+[
+  {
+    "id": "approval-threshold",
+    "question": "When does maintenance work require human approval?",
+    "expected_doc_ids": ["maintenance-approval-policy"],
+    "expected_keywords": ["5,000", "human approval"],
+    "answerable": true
+  },
+  {
+    "id": "citation-refusal",
+    "question": "What should a knowledge assistant do when retrieved evidence is weak?",
+    "expected_doc_ids": ["knowledge-assistant-governance"],
+    "expected_keywords": ["cite", "refuse"],
+    "answerable": true
+  },
+  {
+    "id": "citizen-documents",
+    "question": "How are incoming citizen documents routed and checked?",
+    "expected_doc_ids": ["public-service-document-workflow"],
+    "expected_keywords": ["classified", "completeness", "routed"],
+    "answerable": true
+  },
+  {
+    "id": "warehouse-kpis",
+    "question": "Which warehouse KPIs are reviewed every morning?",
+    "expected_doc_ids": ["warehouse-operations-kpis"],
+    "expected_keywords": ["throughput", "downtime", "maintenance backlog"],
+    "answerable": true
+  },
+  {
+    "id": "vendor-access",
+    "question": "How is vendor access approved and removed?",
+    "expected_doc_ids": ["vendor-access-procedure"],
+    "expected_keywords": ["identity verification", "removed automatically"],
+    "answerable": true
+  },
+  {
+    "id": "unsupported-salary",
+    "question": "What is the chief executive salary and home address?",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  }
+]
