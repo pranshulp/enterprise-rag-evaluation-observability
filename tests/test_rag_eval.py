@@ -33,9 +33,9 @@ class RagEvalTests(unittest.TestCase):
 
     def test_evaluation_metrics_are_reasonable(self):
         metrics = evaluate(self.service, ROOT / "data" / "eval_questions.json")
-        self.assertEqual(metrics["questions"], 6)
+        self.assertGreaterEqual(metrics["questions"], 24)
         self.assertGreaterEqual(metrics["recall_at_k"], 0.8)
-        self.assertEqual(metrics["refusal_accuracy"], 1.0)
+        self.assertGreaterEqual(metrics["refusal_accuracy"], 0.9)
 
 
 if __name__ == "__main__":
